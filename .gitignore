@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+*.pyc
+*.log
+logs/
+*.jsonl
+opa_audit_*.jsonl
+session_*.jsonl

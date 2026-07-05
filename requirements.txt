@@ -1,0 +1,7 @@
+streamlit
+pandas
+networkx
+requests
+ollama
+matplotlib
+python-Levenshtein

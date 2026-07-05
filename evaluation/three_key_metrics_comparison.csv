@@ -1,0 +1,6 @@
+Metric,Baseline,OPA,Difference (OPA - Baseline)
+Levenshtein Average,0.33,2.695,2.3649999999999998
+Levenshtein Normalized,0.066,0.539,0.47300000000000003
+Levenshtein Similarity,0.934,0.461,-0.47300000000000003
+Precision,0.9417,0.9389,-0.0028000000000000247
+P95 Latency (ms),0.0,2078.423,2078.423
